@@ -1,8 +1,9 @@
 OpenWrt 编译 LuCI 插件说明	
-luci-app-accesscontrol	访问时间控制
-luci-app-acme	ACME自动化证书管理环境（已弃）
-luci-app-adblock	ADB广告过滤
-luci-app-adbyby-plus	广告屏蔽大师Plus +
+------------- | -------------
+luci-app-accesscontrol	| 访问时间控制 
+luci-app-acme	| ACME自动化证书管理环境（已弃）
+luci-app-adblock	 | ADB广告过滤
+luci-app-adbyby-plus	广告屏蔽大师Plus +* 
 luci-app-adbyby	广告过滤大师（已弃）
 luci-app-adkill	广告过滤（已弃）
 luci-app-advanced-reboot	Linksys高级重启
